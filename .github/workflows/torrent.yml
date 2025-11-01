@@ -5,10 +5,10 @@ on:
       - master
       
 env:
-  name: "Android Studio and SDK Tools"
-  comment: "Android Studio for Windows"
-  url: "https://redirector.gvt1.com/edgedl/android/studio/install/4.1.2.0/android-studio-ide-201.7042882-windows.exe"
-  file_name: "android-studio-ide-201.7042882-windows.exe"
+  name: "Need For Speed: Most Wanted 2005"
+  comment: "download nfsmw"
+  url: "https://download2446.mediafire.com/wgxi8zke45og86wgtynL1wI8c2E7Jj4D714I6SJVlEfFggdd1fPawiML3gJNjbc7cQRyiOKkwvZ7JQttzhP2nRanuZq-t87ff8U-mDkuLUKydjBM-GQ8icfYHcfvPHEYDhReuGUjZWcliaxyru47-IM3N2EAWQQGjn6rTG9xu101cmO6Vg/cu0l04c3wwbeir3/Need_For_Speed_Most_Wanted_Win_Setup_EN.zip"
+  file_name: "Need For Speed: Most Wanted 2005"
   piece_size: 19 # Check the README.md for recommended piece size
       
 jobs:
